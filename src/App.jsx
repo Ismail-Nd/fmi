@@ -177,10 +177,10 @@ const Hero = () => {
             <span className="w-8 h-[1px] bg-zinc-400"></span>
             Documentary Archive 001
           </p>
-          <h1 className="hero-text text-5xl md:text-8xl lg:text-9xl font-bold tracking-tighter text-zinc-50 leading-[0.9]">
+          <h1 className="hero-text text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-zinc-50 leading-[0.9]">
             Nyamirambo is <br className="hidden md:block" />not a problem.
           </h1>
-          <h2 className="hero-text text-4xl md:text-7xl lg:text-8xl font-serif italic text-zinc-400 mt-2 md:mt-4 leading-tight">
+          <h2 className="hero-text text-3xl md:text-5xl lg:text-6xl font-serif italic text-zinc-400 mt-2 md:mt-4 leading-tight">
             It is a frontier.
           </h2>
           <p className="hero-text mt-8 text-lg md:text-2xl text-zinc-300 max-w-2xl font-light leading-relaxed">
