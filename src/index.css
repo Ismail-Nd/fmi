@@ -2,4 +2,9 @@
 
 @variant dark (&:where(.dark, .dark *));
 
-/* Custom fonts and other styles can go here */
+/* Sora as the primary font */
+*,
+*::before,
+*::after {
+  font-family: 'Sora', sans-serif;
+}
